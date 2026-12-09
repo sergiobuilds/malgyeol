@@ -1,0 +1,81 @@
+{
+	"root_files": [
+		".dockerignore",
+		".editorconfig",
+		".env.example",
+		".env.proof.example",
+		".gitattributes",
+		".gitignore",
+		".gitleaks.toml",
+		".jscpd.json",
+		"AGENTS.md",
+		"Anchor.toml",
+		"CLAUDE.md",
+		"CONTRIBUTING.md",
+		"Cargo.lock",
+		"Cargo.toml",
+		"Dockerfile",
+		"LICENSE",
+		"Makefile",
+		"README.md",
+		"SECURITY.md",
+		"THIRD_PARTY_NOTICES",
+		"bun.lock",
+		"cloudbuild.yaml",
+		"go.mod",
+		"go.sum",
+		"intent.md",
+		"package-lock.json",
+		"package.json",
+		"pnpm-lock.yaml",
+		"pnpm-workspace.yaml",
+		"pyproject.toml",
+		"requirements.txt",
+		"rust-toolchain.toml",
+		"tsconfig.json",
+		"uv.lock",
+		"yarn.lock"
+	],
+	"root_directories": [
+		".agents",
+		".claude",
+		".githooks",
+		".github",
+		"audits",
+		"docs",
+		"fixtures",
+		"pitch",
+		"programs",
+		"proof",
+		"public",
+		"scripts",
+		"src",
+		"tests",
+		"vendor"
+	],
+	"owned_directories": {},
+	"test_paths": [
+		"tests/.+",
+		"src/.+"
+	],
+	"code_paths": [
+		"src/.+",
+		"tests/.+",
+		"scripts/.+",
+		"vendor/.+",
+		"public/.+"
+	],
+	"markdown_paths": [
+		"(docs|\\.github)/.+\\.md",
+		".+/(README|AGENTS)\\.md",
+		"vendor/.+\\.md",
+		"\\.(agents|claude)/.+\\.md",
+		"\\.github/.+\\.md",
+		"audits/.+\\.md",
+		"docs/.+\\.md",
+		"proof/.+\\.md"
+	],
+	"mdx_paths": [
+		"docs/.+\\.mdx"
+	]
+}
